@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kontaktformular</title>
+    <!-- Normalize CSS -->
+    <link rel="stylesheet" href="css/normalize.css" />
+    <!-- Main Styles -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- KONTAKT SEKTION -->
+    <section class="contact">
+      <!-- Kontakt Header -->
+      <header class="contact__header">
+        <h1 class="contact__title">Kontaktformular</h1>
+      </header>
+      <!-- FORMULAR START -->
+      <form class="form" method="post">
+        <!-- Name Feld -->
+        <div class="form__group">
+          <label class="form__label" for="name"> Name * </label>
+          <input
+            class="form__input"
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Dein Name"
+            required
+            minlength="2"
+          />
+        </div>
+        <!-- E-Mail Feld -->
+        <div class="form__group">
+          <label class="form__label" for="email"> E-Mail * </label>
+
+          <input
+            class="form__input"
+            type="email"
+            id="email"
+            name="email"
+            placeholder="deine@email.de"
+            required
+          />
+        </div>
+        <!-- Passwort Feld -->
+        <div class="form__group">
+          <label class="form__label" for="password"> Passwort * </label>
+
+          <input
+            class="form__input"
+            type="password"
+            id="password"
+            name="password"
+            placeholder="Mindestens 8 Zeichen"
+            required
+            minlength="8"
+          />
+        </div>
+        <!-- Telefon Feld-->
+        <div class="form__group">
+          <label class="form__label" for="telefon"> Telefon (optional) </label>
+
+          <input
+            class="form__input"
+            type="tel"
+            id="telefon"
+            name="telefon"
+            placeholder="+49 123 456789"
+            pattern="[0-9+\s]+"
+          />
+        </div>
+        <!-- Bevorzugter Kontaktweg -->
+        <div class="form__group">
+          <p class="form__label">Bevorzugter Kontaktweg *</p>
+
+          <label class="form__radio">
+            <input type="radio" name="kontakt" value="email" required />
+            E-Mail
+          </label>
+
+          <label class="form__radio">
+            <input type="radio" name="kontakt" value="telefon" />
+            Telefon
+          </label>
+
+          <label class="form__radio">
+            <input type="radio" name="kontakt" value="post" />
+            Post
+          </label>
+        </div>
+        <!-- Land Auswahl -->
+        <div class="form__group">
+          <label class="form__label" for="land"> Land (optional) </label>
+          <select class="form__select" id="land" name="land">
+            <option value="">Bitte wählen...</option>
+            <option value="de">Deutschland</option>
+            <option value="at">Österreich</option>
+            <option value="ch">Schweiz</option>
+          </select>
+        </div>
+        <!-- Nachrichtenfeld -->
+        <div class="form__group">
+          <label class="form__label" for="message"> Nachricht * </label>
+          <textarea
+            class="form__textarea"
+            id="message"
+            name="message"
+            placeholder="Deine Nachricht"
+            required
+            maxlength="500"
+          ></textarea>
+        </div>
+        <!-- Formular Button -->
+        <button class="form__button" type="submit">Abschicken</button>
+      </form>
+    </section>
+  </body>
+</html>
